@@ -1,0 +1,27 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Xeona 사용 가이드",
+  "colors": {
+    "primary": "#10B981",
+    "light": "#34D399",
+    "dark": "#059669"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "시작하기",
+        "pages": ["index"]
+      },
+      {
+        "group": "워크플로우",
+        "pages": ["guides/workflow-create"]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "website": "https://xeona.ai"
+    }
+  }
+}
